@@ -1,2 +1,2 @@
-print("Hello Backend World! I am ready.")
-
+name = input("Enter your name: ")
+print(f"welcome,{name}!")   
