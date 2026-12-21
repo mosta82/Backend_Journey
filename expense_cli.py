@@ -6,6 +6,12 @@ def run_cli():
 
     while True:
         title = input("Enter expense title (or type 'done' to finish): ").strip()
+        if title == "":
+            print("Title cannot be empty.")
+            continue
+        if title.isdigit():  
+            print("Title cannot be a number.")
+            continue
         if title.lower() == "done":
             break
 
@@ -21,7 +27,7 @@ def run_cli():
 
     print("\n--- Expense Summary ---")
     for item in expenses:
-        print(f"{item['title']}: {item  }")
+        print(f"{item['title']}: {item['amount']}")
 
     print("Total Expense:", calculate_total(expenses))
 
